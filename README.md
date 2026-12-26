@@ -9,9 +9,6 @@ Extract Google Maps phone numbers & other data unlimited from browser.
   <a href="https://gmapscraper.online/" target="_blank">
     <img src="https://img.shields.io/badge/Google%20Maps-Lead%20Scraper-success?style=for-the-badge" />
   </a>
-  <a href="https://gmapscraper.online/" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-Bulk%20Sender-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
 </p>
 
 <hr>
@@ -21,7 +18,6 @@ Extract Google Maps phone numbers & other data unlimited from browser.
 <ul>
   <li>🔍 Extract Google Maps business leads instantly</li>
   <li>📞 Collect phone numbers, emails, websites & addresses</li>
-  <li>💬 Send WhatsApp bulk messages automatically</li>
   <li>📊 Export leads in CSV / Excel format</li>
   <li>🌍 Search businesses from any country or city</li>
   <li>⚡ Fast cloud-based scraper</li>
