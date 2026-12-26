@@ -1,6 +1,6 @@
-# google-maps-lead-scraper-with-whatsapp-bulk-sender
+# google-maps-lead-scraper
 
-Extract Google Maps phone numbers in seconds & send messages to WhatsApp automatically.
+Extract Google Maps phone numbers & other data unlimited from browser.
 
 <p align="center">
   <a href="https://gmapscraper.online/" target="_blank">
